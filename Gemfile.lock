@@ -28,7 +28,7 @@ GEM
       shikashi (~> 0.6)
       vault (~> 0.17)
     connection_pool (2.4.1)
-    csv (3.3.3)
+    csv (3.3.8)
     diff-lcs (1.5.1)
     down (5.4.1)
       addressable (~> 2.8)
@@ -51,7 +51,7 @@ GEM
     hamster (3.0.0)
       concurrent-ruby (~> 1.0)
     hiera (3.12.0)
-    httparty (0.23.1)
+    httparty (0.25.1)
       csv
       mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
@@ -69,7 +69,8 @@ GEM
     mini_mime (1.1.5)
     minitar (0.9)
     minitest (5.24.1)
-    multi_xml (0.6.0)
+    multi_xml (0.9.1)
+      bigdecimal (>= 3.1, < 5)
     mutex_m (0.2.0)
     net-http (0.4.1)
       uri
